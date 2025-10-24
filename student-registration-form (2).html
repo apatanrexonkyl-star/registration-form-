@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration Form</title>
+    <style>
+        /* New styles for requested changes */
+        body {
+            font-family: Arial, sans-serif;
+            /* 1. Entire screen color: Blue */
+            background-color: #007BFF; /* A standard, professional blue */
+            margin: 0;
+            padding: 0;
+            display: flex;
+            /* 2. Registration form position: Right side */
+            justify-content: flex-end; /* Pushes content to the right */
+            align-items: center;
+            height: 100vh;
+            /* Add padding to prevent the form from touching the screen edge */
+            padding-right: 50px; 
+            box-sizing: border-box;
+        }
+
+        .form-container {
+            /* 3. Registration form interior color: Yellow-green */
+            background-color: #C7F79E; /* A light yellow-green */
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3); /* Stronger shadow for contrast */
+            width: 100%;
+            max-width: 500px;
+        }
+        
+        /* Existing styles with minor adjustments */
+        h2 {
+            text-align: center;
+            color: #333;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: bold;
+            color: #555;
+        }
+
+        .form-group input,
+        .form-group select {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            font-size: 16px;
+            color: #333;
+            box-sizing: border-box;
+        }
+
+        .form-group input[type="radio"] {
+            width: auto;
+            margin-right: 10px;
+        }
+        
+        /* Register button base style (Original Green) */
+        .form-group input[type="submit"] {
+            background-color: #4CAF50; /* Base Green */
+            color: white;
+            border: none;
+            cursor: pointer;
+            padding: 10px 20px;
+            font-size: 16px;
+            border-radius: 5px;
+            width: 100%;
+            
+            /* 4. Button transition effect */
+            /* Add transition for background-color to make the change slow */
+            transition: background-color 0.5s ease-in-out; 
+        }
+
+        /* 4. Button effect: Slowly turning to black */
+        .form-group input[type="submit"]:hover,
+        .form-group input[type="submit"]:focus {
+            background-color: #000000; /* Black on touch/hover/focus */
+        }
+        
+        /* Original styles for alignment and spacing */
+        .form-group input[type="text"], .form-group input[type="email"], .form-group input[type="tel"], .form-group select {
+            margin-bottom: 10px;
+        }
+
+        .form-group .gender-radio {
+            display: inline-block;
+            margin-right: 20px;
+        }
+
+        .form-group .gender-radio label {
+            display: inline;
+            margin-right: 10px;
+        }
+
+        .form-group .gender-radio input {
+            margin-right: 5px;
+        }
+
+    </style>
+</head>
+<body>
+
+    <div class="form-container">
+        <h2>Student Registration Form</h2>
+        <form action="" method="POST">
+            <div class="form-group">
+                <label for="first-name">First Name</label>
+                <input type="text" id="first-name" name="first-name" required>
+            </div>
+
+            <div class="form-group">
+                <label for="last-name">Last Name</label>
+                <input type="text" id="last-name" name="last-name" required>
+            </div>
+
+            <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" required>
+            </div>
+
+            <div class="form-group">
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" name="phone" required>
+            </div>
+
+            <div class="form-group">
+                <label for="dob">Date of Birth</label>
+                <input type="date" id="dob" name="dob" required>
+            </div>
+
+            <div class="form-group">
+                <label for="gender">Gender</label>
+                <div class="gender-radio">
+                    <input type="radio" id="male" name="gender" value="Male" required>
+                    <label for="male">Male</label>
+                    <input type="radio" id="female" name="gender" value="Female">
+                    <label for="female">Female</label>
+                    <input type="radio" id="other" name="gender" value="Other">
+                    <label for="other">Other</label>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <input type="submit" value="Register">
+            </div>
+        </form>
+    </div>
+
+</body>
+</html>
